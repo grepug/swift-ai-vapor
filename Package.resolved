@@ -1,5 +1,5 @@
 {
-  "originHash" : "cc752d81ba6d556af7c9adfc143476a4cc7cee5ba18d3aa4cb865adf44a1760f",
+  "originHash" : "d34063f9acbac6d3dcdd03e993bb5f45e5ac35a079e7c354ea6bbac3de1252f6",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/grepug/swift-ai.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "522b84f95b22293aad14f4d715a95022a4368f9c"
+        "branch" : "for-vis-vapor",
+        "revision" : "6c1a8c5af1c4d57650fd6c0a7ea5816cacc9b40e"
       }
     },
     {
